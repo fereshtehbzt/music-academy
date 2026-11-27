@@ -1,14 +1,18 @@
 package com.musicacademy;
 
+import java.time.LocalDate;
+
 public class Session {
     private int id;
     private String courseName;
     private String teacherName;
+    private LocalDate date;
 
     public Session(int id, String courseName, String teacherName) {
         this.id = id;
         this.courseName = courseName;
         this.teacherName = teacherName;
+        this.date = LocalDate.now();
     }
 
     public int getId() {
@@ -33,5 +37,13 @@ public class Session {
 
     public void setTeacherName(String teacherName) {
         this.teacherName = teacherName;
+    }
+
+    public LocalDate getDate() {
+        return date;
+    }
+
+    public void setDate(LocalDate date) {
+        this.date = date;
     }
 }
