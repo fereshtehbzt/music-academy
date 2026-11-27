@@ -7,12 +7,14 @@ public class Session {
     private String courseName;
     private String teacherName;
     private LocalDate date;
+    private int roomNumber;
 
-    public Session(int id, String courseName, String teacherName) {
+    public Session(int id, String courseName, String teacherName, int roomNumber) {
         this.id = id;
         this.courseName = courseName;
         this.teacherName = teacherName;
         this.date = LocalDate.now();
+        this.roomNumber = roomNumber;
     }
 
     public int getId() {
@@ -45,5 +47,13 @@ public class Session {
 
     public void setDate(LocalDate date) {
         this.date = date;
+    }
+
+    public int getRoomNumber() {
+        return roomNumber;
+    }
+
+    public void setRoomNumber(int roomNumber) {
+        this.roomNumber = roomNumber;
     }
 }
