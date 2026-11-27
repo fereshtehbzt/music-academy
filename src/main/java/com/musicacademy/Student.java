@@ -4,11 +4,15 @@ public class Student {
     private int id;
     private String name;
     private int age;
+    private  String phoneNumber;
+    private int level;
 
-    public Student(int id, String name, int age) {
+    public Student(int id, String name, int age, String phoneNumber, int level) {
         this.id = id;
         this.name = name;
         this.age = age;
+        this.phoneNumber = phoneNumber;
+        this.level = level;
     }
 
     public int getId() {
@@ -33,5 +37,21 @@ public class Student {
 
     public void setAge(int age) {
         this.age = age;
+    }
+
+    public String getPhoneNumber() {
+        return phoneNumber;
+    }
+
+    public void setPhoneNumber(String phoneNumber) {
+        this.phoneNumber = phoneNumber;
+    }
+
+    public int getLevel() {
+        return level;
+    }
+
+    public void setLevel(int level) {
+        this.level = level;
     }
 }
