@@ -16,11 +16,7 @@ public class Course {
     }
 
     public boolean hasCapacity() {
-        if (capacity > 0) {
-            return true;
-        } else {
-            return false;
-        }
+        return capacity > 0;
     }
 
     public int getId() {
