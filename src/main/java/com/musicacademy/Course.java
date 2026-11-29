@@ -5,14 +5,14 @@ public class Course {
     private String title;
     private int duration;
     private int capacity;
-    private  double price;
+    private double price;
 
     public Course(int id, String title, int duration, int capacity, double price) {
         this.id = id;
         this.title = title;
         this.duration = duration;
         this.capacity = capacity;
-         this.price = price;
+        this.price = price;
     }
 
     public boolean hasCapacity() {
